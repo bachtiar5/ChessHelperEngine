@@ -1,7 +1,7 @@
 {
-  "latestVersion": "2.2.0",
+  "latestVersion": "2.3.0",
   "downloadUrl": "https://github.com/bachtiar5/ChessHelperEngine/releases",
-  "changelog": "v2.2.0: Smart 3-Pillar Fair-Play Detector, Opponent Move Grading, & Auto-Update Checker",
+  "changelog": "v2.3.0: Mode Main vs Review + Rotate Papan + Pilih Sisi Putih/Hitam, Fix Badge Lawan/Kita, Kalibrasi Akurasi CAPS2, & Fair-Play 3-Pilar",
   "forceUpdate": false,
-  "updatedAt": "2026-12-25"
+  "updatedAt": "2026-12-26"
 }
