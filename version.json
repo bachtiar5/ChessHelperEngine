@@ -1,0 +1,7 @@
+{
+  "latestVersion": "2.2.0",
+  "downloadUrl": "https://github.com/bachtiar5/ChessHelperEngine/releases",
+  "changelog": "v2.2.0: Smart 3-Pillar Fair-Play Detector, Opponent Move Grading, & Auto-Update Checker",
+  "forceUpdate": false,
+  "updatedAt": "2026-12-25"
+}
